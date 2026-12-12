@@ -1,0 +1,20 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f198466012.webp",
+   "files": [
+    "photo-f198466012-500.webp",
+    "photo-f198466012-960.webp",
+    "photo-f198466012.webp"
+   ],
+   "id": "f198466012",
+   "alt": "Hand reaching to turn on light switch on textured wall",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hand_reaching_to_turn_on_light_switch_on_textured_wall.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

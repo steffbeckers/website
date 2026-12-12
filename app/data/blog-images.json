@@ -1,0 +1,62 @@
+{
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/certificate-manager-computer-personal.png": [
+    960,
+    444
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/certificate-manager-computer-trusted-root.png": [
+    960,
+    444
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/certificate-manager-user-personal.png": [
+    1035,
+    444
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/certificate-manager-user-trusted-root.png": [
+    1035,
+    444
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/this-site-cant-be-reached-localhost-refused-to-connect.png": [
+    666,
+    409
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/visual-studio-running-web-api-with-iis-express-ssl-popup-warning.png": [
+    410,
+    380
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/visual-studio-running-web-api-with-iis-express-ssl-popup.png": [
+    1324,
+    1040
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/visual-studio-running-web-api-with-iis-express-with-output.png": [
+    1324,
+    1040
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/visual-studio-running-web-api-with-iis-express.png": [
+    1207,
+    1040
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/visual-studio-running-web-api-with-kestrel.png": [
+    1208,
+    793
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/web-api-swagger.png": [
+    833,
+    514
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/windows-search-certificate.png": [
+    345,
+    681
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/windows-search-computer-certificate.png": [
+    345,
+    681
+  ],
+  "/blog/iis-express-localhost-ssl-certificate-reset/images/windows-terminal-reset-iis-express-ssl.png": [
+    905,
+    128
+  ],
+  "/blog/win-acme/images/win-acme-usage.png": [
+    984,
+    398
+  ]
+}

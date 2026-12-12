@@ -1,0 +1,15 @@
+.taste-skill/
+shots/
+Thumbs.db
+.DS_Store
+.nuxt/
+.output/
+.data/
+.cache/
+.pnpm-store/
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
